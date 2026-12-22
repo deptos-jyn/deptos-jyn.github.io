@@ -1,0 +1,62 @@
+<!DOCTYPE html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Cómo leer esta página</title>
+<meta name="robots" content="noindex,nofollow,noarchive,noimageindex"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..100,400..900&display=swap"><style>:root{color-scheme:light dark;--bg:light-dark(#fff,#17130f);--ink:light-dark(#191512,#f6efe9);--sub:light-dark(#625950,#b9ada2);--line:light-dark(#ded7d0,#3d352e);--soft:light-dark(#f4f0ec,#241e19);--rojo:#ff5b35;--tinta:#1b0d07}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Archivo,"Arial Narrow",Arial,sans-serif;overflow-x:clip}
+h1,h2{line-height:1.05;margin:0;font-stretch:80%;font-weight:850;text-wrap:balance}
+p{margin:0}a{color:inherit}
+.top,nav,main,.fuera,footer{padding-inline:max(16px,calc((100vw - 1240px)/2))}
+.top{background:var(--rojo);color:var(--tinta);padding-block:28px 24px}
+.top h1{font-size:clamp(38px,7vw,60px)}.top p{margin-top:8px;font-size:17px}
+nav{display:flex;flex-wrap:wrap;gap:12px 24px;align-items:center;justify-content:space-between;padding-block:14px;border-bottom:1px solid var(--line)}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+button,select{font:inherit;color:inherit;min-height:44px;border:1px solid var(--line);background:var(--bg);border-radius:6px;padding:0 14px;cursor:pointer}
+button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+:focus-visible{outline:3px solid var(--rojo);outline-offset:2px}
+article{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:clamp(20px,3vw,40px);padding-block:32px;border-bottom:1px solid var(--line);align-items:start;scroll-margin-top:12px}
+article[hidden]{display:none}
+.gal{position:relative;border-radius:8px;overflow:hidden;background:var(--soft)}
+.tira{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;aspect-ratio:4/3}
+.tira::-webkit-scrollbar{display:none}
+.tira img{flex:0 0 100%;width:100%;height:100%;object-fit:contain;scroll-snap-align:start}
+.gal button{position:absolute;top:50%;translate:0 -50%;width:44px;padding:0;border:0;border-radius:50%;background:#fff;color:#191512;font-size:26px;line-height:1}
+.ant{left:10px}.sig{right:10px}
+.cta{position:absolute;right:10px;bottom:10px;background:#191512;color:#fff;border-radius:4px;padding:2px 8px;font-size:14px}
+.vacia{aspect-ratio:4/3;display:grid;place-items:center;text-align:center;color:var(--sub);padding:20px}
+article header,.hoja header{display:flex;justify-content:space-between;gap:16px;align-items:start}
+header p{color:var(--sub)}header h2{font-size:clamp(26px,3vw,34px)}
+.nota{background:var(--rojo);color:var(--tinta);border-radius:8px;padding:8px 12px;font-size:32px;line-height:1;text-align:center;flex:none;font-weight:850}
+.nota small{display:block;font-size:13px;font-weight:600;margin-top:4px}
+.precio{margin:16px 0}.precio b{font-size:28px}.precio span{display:block;color:var(--sub);font-size:15px}
+dl{margin:0;display:grid;gap:8px}dl div{display:grid;grid-template-columns:9em minmax(0,1fr);gap:12px}
+dt{color:var(--sub);font-size:15px}dd{margin:0}
+.ojo{margin:16px 0;background:var(--soft);padding:10px 14px;border-radius:6px}
+.links{display:flex;flex-wrap:wrap;gap:10px}.links a{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border:1px solid var(--ink);border-radius:6px;text-decoration:none;font-weight:650}
+.links .pri{background:var(--ink);color:var(--bg)}
+summary{cursor:pointer;min-height:44px;display:flex;align-items:center;text-decoration:underline;text-underline-offset:3px;margin-top:6px}
+.notas{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.notas li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 12px}.notas i{grid-column:1/-1;height:8px;background:var(--line);border-radius:4px;overflow:hidden}
+.notas u{display:block;height:100%;background:var(--rojo)}.notas small{grid-column:1/-1;color:var(--sub);font-size:14px}.pt{font-weight:750}
+.fuera{padding-block:28px}.fuera h2{font-size:24px}.fuera ul{padding-left:20px}
+footer{background:var(--soft);padding-block:24px;color:var(--sub)}footer p{max-width:75ch}
+@media(max-width:820px){article{grid-template-columns:minmax(0,1fr);padding-block:20px 28px}}
+.guia{display:inline-flex;align-items:center;min-height:44px;padding:8px 16px;margin-top:6px;background:var(--tinta);color:#fff;border-radius:6px;text-decoration:none;font-size:16px;font-weight:650}
+.expl{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:36px clamp(24px,5vw,64px);padding-block:36px 48px}.expl h2{font-size:28px;margin-bottom:10px}.expl p{max-width:68ch}.expl p+p,.expl dl+p{margin-top:12px}.expl dl,.expl .notas{margin-top:14px}
+.ancho{grid-column:1/-1}.ancho .notas{grid-template-columns:repeat(2,minmax(0,1fr));gap:20px clamp(24px,5vw,64px)}.expl .notas small{font-size:15px}.expl .notas i{height:12px;margin-block:4px}.expl .pt{font-size:20px}.rangos dt{color:var(--ink);font-weight:750;font-size:18px}
+@media(max-width:700px){.expl,.ancho .notas{grid-template-columns:minmax(0,1fr)}}
+</style></head><body>
+<div class=top><h1>Cómo leer esta página</h1><p>Es una selección de departamentos en arriendo, con fotos y una nota para compararlos rápido.</p><p><a class=guia href="./">Ver los departamentos</a></p></div>
+<main class=expl>
+<section><h2>Qué se busca</h2><p>Un departamento para arrendar en Santiago o en la costa.</p>
+<dl><div><dt>En Santiago</dt><dd>Las Condes, Providencia, Vitacura y Lo Barnechea</dd></div><div><dt>En la costa</dt><dd>Concón y Reñaca</dd></div>
+<div><dt>Imprescindible</dt><dd>2 dormitorios, 2 baños, 60 m² útiles o más, terraza y estacionamiento</dd></div>
+<div><dt>Ideal</dt><dd>Amoblado, cerca del Metro o de la locomoción y con áreas verdes</dd></div></dl>
+<p>A veces el aviso no menciona algo imprescindible. En ese caso el departamento sigue en la lista, con el dato por confirmar en “Ojo con”.</p></section>
+<section><h2>Cómo se arma la lista</h2><p>Todos los días se buscan avisos nuevos. A cada uno se le revisan los datos, el barrio y el costo total al mes, y se le pone una nota. Los mejores quedan arriba.</p>
+<p>El siguiente paso es elegir los favoritos, preguntar lo que falta y visitarlos.</p></section>
+<section class=ancho><h2>Qué pesa más en la nota</h2><p>Cada departamento recibe una nota de 1 a 10 en seis temas. Mientras mayor el porcentaje, más influye ese tema en la nota final.</p>
+<ul class=notas><li><b>Costo y valor/m²</b><span class=pt>27%</span><i><u style="width:100%"></u></i><small>Cuánto se paga al mes sumando arriendo y gastos comunes, y cuánto cuesta cada m².</small></li><li><b>Ubicación y transporte</b><span class=pt>22,5%</span><i><u style="width:83%"></u></i><small>Minutos a pie al Metro y qué hay cerca: supermercados, farmacias y parques. En la costa cuentan las micros, porque no hay Metro.</small></li><li><b>Dimensiones y terraza</b><span class=pt>18%</span><i><u style="width:67%"></u></i><small>Los m² útiles, la terraza y hacia dónde da el departamento.</small></li><li><b>Edificio y extras</b><span class=pt>13,5%</span><i><u style="width:50%"></u></i><small>Estacionamiento, bodega, ascensor, piscina, gimnasio y seguridad.</small></li><li><b>Amoblado</b><span class=pt>10%</span><i><u style="width:37%"></u></i><small>Suma si se arrienda con muebles. Es una preferencia, no una condición.</small></li><li><b>Requisitos</b><span class=pt>9%</span><i><u style="width:33%"></u></i><small>Qué piden para arrendar: garantía, comisión, papeles y plazo.</small></li></ul></section>
+<section class=ancho><h2>Qué significa la nota final</h2>
+<dl class=rangos><div><dt>8,0 o más</dt><dd><b>Prioridad Alta.</b> Vale la pena verlo pronto.</dd></div><div><dt>6,5 a 7,9</dt><dd><b>Observación.</b> Buena opción, con algo en contra o datos por confirmar.</dd></div><div><dt>Menos de 6,5</dt><dd><b>Descartado.</b> No aparece en la página.</dd></div></dl>
+<p>Si el aviso no informa un dato, esa parte recibe un 5. Por eso una nota puede subir o bajar cuando se confirma. En cada departamento, “Cómo se calculó la nota” muestra el detalle.</p></section>
+</main></body></html>
