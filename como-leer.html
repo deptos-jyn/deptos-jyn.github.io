@@ -47,6 +47,10 @@ footer{background:var(--soft);padding-block:24px;color:var(--sub)}footer p{max-w
 .filtros{display:grid;gap:10px}.chips{align-items:center}.chips span{width:5.5em;color:var(--sub);font-size:15px}
 #nada{padding:48px 16px;text-align:center;color:var(--sub)}
 @media(max-width:600px){.chips span{width:100%;margin-bottom:-4px}.chips button{padding:0 11px}}
+.gal .fav{top:10px;right:10px;translate:none;height:44px;display:grid;place-items:center}.fav svg{width:26px;height:26px;fill:none;stroke:#191512;stroke-width:2;stroke-linejoin:round}
+.gal .fav[aria-pressed=true]{background:#fff}.fav[aria-pressed=true] svg{fill:#e0193c;stroke:#e0193c}.gal button[hidden]{display:none}
+#aviso{color:var(--sub);font-size:14px;overflow-wrap:anywhere}
+#recibidos{display:flex;flex-wrap:wrap;gap:10px 14px;align-items:center;background:var(--soft);padding:12px max(16px,calc((100vw - 1240px)/2))}#recibidos[hidden]{display:none}
 </style></head><body>
 <div class=top><h1>Cómo leer esta página</h1><p>Es una selección de departamentos en arriendo, con fotos y una nota para compararlos rápido.</p><p><a class=guia href="./">Ver los departamentos</a></p></div>
 <main class=expl>
@@ -62,4 +66,5 @@ footer{background:var(--soft);padding-block:24px;color:var(--sub)}footer p{max-w
 <section class=ancho><h2>Qué significa la nota final</h2>
 <dl class=rangos><div><dt>8,0 o más</dt><dd><b>Prioridad Alta.</b> Vale la pena verlo pronto.</dd></div><div><dt>6,5 a 7,9</dt><dd><b>Observación.</b> Buena opción, con algo en contra o datos por confirmar.</dd></div><div><dt>Menos de 6,5</dt><dd><b>Descartado.</b> No aparece en la página.</dd></div></dl>
 <p>Si el aviso no informa un dato, esa parte recibe un 5. Por eso una nota puede subir o bajar cuando se confirma. En cada departamento, “Cómo se calculó la nota” muestra el detalle.</p></section>
+<section class=ancho><h2>Cómo guardar favoritos</h2><p>Toca el corazón sobre la foto para guardar un departamento, y “Ver mis favoritos” para ver solo esos. Quedan guardados en el celular o computador donde los marcaste. Para que otra persona los vea, usa “Copiar link con mis favoritos” y mándale ese link.</p></section>
 </main></body></html>
